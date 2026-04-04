@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_21",
+  "package": "com.liang.itempickuptoast.mixin",
+  "mixins": [
+  ],
+  "client": [
+    "ClientCommonPacketListenerImplMixin",
+    "ClientPacketListenerMixin",
+    "GuiMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
