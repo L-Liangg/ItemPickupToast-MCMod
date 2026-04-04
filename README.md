@@ -1,4 +1,4 @@
-# ItemPickupToast
+# Item Pickup Toast
 
 A lightweight Minecraft Forge mod that displays recently picked up items directly on your HUD. Never lose track of what you've collected again!
 
